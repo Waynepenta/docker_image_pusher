@@ -161,6 +161,7 @@ docker.io/apecloud/xtrabackup:8.4
 #amazon/aws-cli
 #docker.io/apecloud/percona-xtrabackup:8.4
 #docker.io/apecloud/mysql:8.0.44
-pgvector/pgvector:pg17
-ghcr.io/multica-ai/multica-backend:latest
-ghcr.io/multica-ai/multica-web:latest
+#pgvector/pgvector:pg17
+#ghcr.io/multica-ai/multica-backend:latest
+#ghcr.io/multica-ai/multica-web:latest
+golang:1.27.4-alpine
