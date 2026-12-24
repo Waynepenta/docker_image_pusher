@@ -165,4 +165,7 @@ docker.io/apecloud/xtrabackup:8.4
 #ghcr.io/multica-ai/multica-backend:latest
 #ghcr.io/multica-ai/multica-web:latest
 #golang:1.27.4-alpine
-ghcr.io/multica-ai/multica-collab
+#ghcr.io/multica-ai/multica-collab
+docker.io/library/node:22.23.4-alpine
+docker.io/library/node:22.23.4-alpine
+docker.io/library/alpine:3.24
