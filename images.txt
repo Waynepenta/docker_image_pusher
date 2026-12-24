@@ -164,4 +164,5 @@ docker.io/apecloud/xtrabackup:8.4
 #pgvector/pgvector:pg17
 #ghcr.io/multica-ai/multica-backend:latest
 #ghcr.io/multica-ai/multica-web:latest
-golang:1.27.4-alpine
+#golang:1.27.4-alpine
+ghcr.io/multica-ai/multica-collab
